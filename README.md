@@ -20,7 +20,7 @@
 
 ## About Me
 
-- 🎓 First-year BCA (AI/ML Major) at Integral University
+- 🎓 Second-Year BCA (AI/ML Major) at Integral University
 - 💻 Backend developer building production-ready APIs with Python, FastAPI, PostgreSQL, Redis
 - 🔒 Cybersecurity Bug Bounty Hunter with 150+ responsible vulnerability disclosures
 - 🏆 Hall of Fame: Siemens, Hootsuite, Philips, Takealot, FilePreviews
